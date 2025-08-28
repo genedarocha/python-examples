@@ -92,3 +92,8 @@ npx cypress run --config-file cypress-test-repo/cypress.config.js
 ## Contributing
 
 PRs welcome for new examples or improvements. Keep examples small, runnable, and well-named.
+
+## Links
+
+- Portfolio: https://genedarocha.com
+- Voxstar: https://voxstar.com

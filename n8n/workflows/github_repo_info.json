@@ -1,0 +1,20 @@
+{
+  "name": "GitHub Repo Info",
+  "nodes": [
+    {
+      "parameters": {
+        "owner": "n8n-io",
+        "repository": "n8n"
+      },
+      "id": "github1",
+      "name": "GitHub",
+      "type": "n8n-nodes-base.github",
+      "typeVersion": 2,
+      "position": [
+        380,
+        240
+      ]
+    }
+  ],
+  "connections": {}
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Airtable List Records",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "list",
+        "baseId": "appXXXXXXXXXXXXXX",
+        "tableId": "tblXXXXXXXXXXXXXX"
+      },
+      "id": "airtable1",
+      "name": "Airtable",
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 1,
+      "position": [
+        380,
+        240
+      ]
+    }
+  ],
+  "connections": {}
+}

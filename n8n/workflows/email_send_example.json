@@ -1,0 +1,22 @@
+{
+  "name": "Email Send Example",
+  "nodes": [
+    {
+      "parameters": {
+        "fromEmail": "you@example.com",
+        "toEmail": "dest@example.com",
+        "subject": "Hello from n8n",
+        "text": "This is a test email from n8n workflow."
+      },
+      "id": "email1",
+      "name": "Email Send",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2,
+      "position": [
+        380,
+        240
+      ]
+    }
+  ],
+  "connections": {}
+}

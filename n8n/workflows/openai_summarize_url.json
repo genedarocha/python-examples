@@ -1,0 +1,75 @@
+{
+  "name": "OpenAI Summarize URL",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "summarize",
+        "responseMode": "lastNode"
+      },
+      "id": "webhook1",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        180,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "functionCode": "const url = items[0].json.url || 'https://example.com'; return [{ json: { url } }];"
+      },
+      "id": "function1",
+      "name": "Function",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 2,
+      "position": [
+        400,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "url": "={{$json.url}}"
+      },
+      "id": "http1",
+      "name": "HTTP Request",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 3,
+      "position": [
+        620,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "resource": "chat",
+        "operation": "chat",
+        "model": "gpt-4o-mini",
+        "messages": [
+          {
+            "text": "Summarize the following page in 5 bullets:",
+            "type": "system"
+          },
+          {
+            "text": "={{$json[\"body\"]}}",
+            "type": "user"
+          }
+        ]
+      },
+      "id": "openai1",
+      "name": "OpenAI",
+      "type": "n8n-nodes-base.openAi",
+      "typeVersion": 4,
+      "position": [
+        860,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "webhook1": { "main": [[ {"node": "Function", "type": "main", "index": 0 } ]] },
+    "function1": { "main": [[ {"node": "HTTP Request", "type": "main", "index": 0 } ]] },
+    "http1": { "main": [[ {"node": "OpenAI", "type": "main", "index": 0 } ]] }
+  }
+}

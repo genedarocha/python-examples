@@ -1,0 +1,22 @@
+{
+  "name": "Google Sheets Append",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "append",
+        "sheetId": "YOUR_SHEET_ID",
+        "range": "Sheet1!A1",
+        "values": [["n8n", "example", "row"]]
+      },
+      "id": "gsheets1",
+      "name": "Google Sheets",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 3,
+      "position": [
+        380,
+        240
+      ]
+    }
+  ],
+  "connections": {}
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Slack Post Message",
+  "nodes": [
+    {
+      "parameters": {
+        "channel": "#general",
+        "text": "Hello from n8n!"
+      },
+      "id": "slack1",
+      "name": "Slack",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 1,
+      "position": [
+        380,
+        240
+      ]
+    }
+  ],
+  "connections": {}
+}

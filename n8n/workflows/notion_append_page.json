@@ -1,0 +1,21 @@
+{
+  "name": "Notion Append to Page",
+  "nodes": [
+    {
+      "parameters": {
+        "operation": "append",
+        "pageId": "YOUR_NOTION_PAGE_ID",
+        "text": "New entry from n8n"
+      },
+      "id": "notion1",
+      "name": "Notion",
+      "type": "n8n-nodes-base.notion",
+      "typeVersion": 1,
+      "position": [
+        380,
+        240
+      ]
+    }
+  ],
+  "connections": {}
+}

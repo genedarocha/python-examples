@@ -1,0 +1,48 @@
+{
+  "name": "Webhook Echo",
+  "nodes": [
+    {
+      "parameters": {
+        "path": "echo",
+        "responseMode": "lastNode",
+        "options": {
+          "responseData": "json"
+        }
+      },
+      "id": "webhook1",
+      "name": "Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 1,
+      "position": [
+        240,
+        240
+      ]
+    },
+    {
+      "parameters": {
+        "functionCode": "return items;"
+      },
+      "id": "function1",
+      "name": "Function",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 2,
+      "position": [
+        480,
+        240
+      ]
+    }
+  ],
+  "connections": {
+    "webhook1": {
+      "main": [
+        [
+          {
+            "node": "Function",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}
